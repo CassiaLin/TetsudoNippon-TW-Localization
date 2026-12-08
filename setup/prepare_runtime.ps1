@@ -11,13 +11,20 @@ $marker = Join-Path $runtime 'ready.txt'
 $owner = Join-Path $runtime 'created-by-twmod.txt'
 $sourcesFile = Join-Path $PSScriptRoot 'runtime-sources.json'
 $lockFile = Join-Path $PSScriptRoot 'requirements-lock.txt'
-$stamp = (Get-FileHash $sourcesFile).Hash + (Get-FileHash $lockFile).Hash
+# 直接用 .NET 計算雜湊：部分環境的 Windows PowerShell 找不到 Get-FileHash
+function Get-Sha256($path) {
+    $stream = [IO.File]::OpenRead($path)
+    try { -join ([Security.Cryptography.SHA256]::Create().ComputeHash($stream) | ForEach-Object { $_.ToString('x2') }) }
+    finally { $stream.Dispose() }
+}
+
+$stamp = (Get-Sha256 $sourcesFile) + (Get-Sha256 $lockFile)
 
 if ((Test-Path -LiteralPath $marker) -and (Get-Content -LiteralPath $marker -Raw).Trim() -eq $stamp) { exit 0 }
 
 function Get-Verified($source, $target) {
     Invoke-WebRequest -Uri $source.url -OutFile $target -UseBasicParsing
-    $actual = (Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash
+    $actual = Get-Sha256 $target
     if ($actual -ne $source.sha256) { throw "下載檔案雜湊不符：$($source.url)" }
 }
 
