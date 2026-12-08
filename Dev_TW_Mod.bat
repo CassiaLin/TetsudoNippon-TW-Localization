@@ -8,7 +8,7 @@ if errorlevel 1 exit /b 1
 
 if "%~1"=="" goto shell
 "%~dp0runtime\python.exe" -I -X utf8 "%~dp0devtool.py" %*
-exit /b
+exit /b %errorlevel%
 
 :shell
 "%~dp0runtime\python.exe" -I -X utf8 "%~dp0devtool.py"
