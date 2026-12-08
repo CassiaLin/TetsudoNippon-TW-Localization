@@ -17,7 +17,7 @@
 > Windows 可能對下載的批次檔顯示安全性警告。確認來源是本倉庫後，按「其他資訊 → 仍要執行」。
 
 首次執行時，腳本 [setup/prepare_runtime.ps1](setup/prepare_runtime.ps1) 會從 python.org 與 PyPI 下載固定版本的
-可攜版 Python 和套件，核對 SHA-256 後放在本資料夾的 `runtime\`。不安裝到系統，刪除資料夾即清除。
+可攜版 Python 和套件，核對 SHA-256 後放在本資料夾的 `runtime\`（約 110 MB）。不安裝到系統，刪除資料夾即清除。
 
 原始檔備份在遊戲目錄的 `_Backup_TW_Mod\`。偵測到檔案被外部修改（例如遊戲更新）時會中止。
 
