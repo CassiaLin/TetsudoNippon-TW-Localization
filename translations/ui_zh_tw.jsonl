@@ -1,0 +1,158 @@
+{"file": "1ed7fad60facbae85346a080de944707.bundle", "path_id": -253746069701236650, "field": "m_text", "src_sha256": "06ced20e86474df19114fbe7ecc1b6699b3ded21079dcfa0196b6194b5a7e394", "zh": "<size=30>【對話框範例】標題為30px</size>\n\n範例文字　文字大小為30px\n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊"}
+{"file": "9b898bfe039218ec99b44549626dd63f.bundle", "path_id": -752714613144966631, "field": "m_text", "src_sha256": "06ced20e86474df19114fbe7ecc1b6699b3ded21079dcfa0196b6194b5a7e394", "zh": "<size=30>【對話框範例】標題為30px</size>\n\n範例文字　文字大小為30px\n啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊"}
+{"file": "9b898bfe039218ec99b44549626dd63f.bundle", "path_id": 1826984938064095769, "field": "m_text", "src_sha256": "8f90d85ec13a0b1b12d81203f2f3262ca156028a94aeaf91ae52fcd5a9de4170", "zh": "是"}
+{"file": "9b898bfe039218ec99b44549626dd63f.bundle", "path_id": 4175265879361825305, "field": "m_text", "src_sha256": "48ef2b674823d03d45863e46e4706682f9588ef1d13921134ae3a8508483ffb5", "zh": "否"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -7576449771288116417, "field": "m_text", "src_sha256": "48ccd3a03dbbc2b96c67ff0da85552d845429993bcb164f0b9087c597b6ef3a9", "zh": "變更剩餘時間"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -6606701877287632065, "field": "m_text", "src_sha256": "503a9895f048b3b84d58316e1fa3c0dd376ae89aeaad5541acc19fcc0cc53983", "zh": "畫面剩餘時間："}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -5506839575106206913, "field": "m_text", "src_sha256": "949e0b6291d96620b405283fa3dbc158b8ea5abb0ee01e82f4dbdd469b4e8f7c", "zh": "影片時間:"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -3776060117608611009, "field": "m_text", "src_sha256": "3fbf4cd7a26dd5d240d7c55e78a0188a769b9c60974ed3ea19cf9f6e18ad578e", "zh": "輔助模式 [x]"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -3584598268449963201, "field": "m_text", "src_sha256": "5af385dd2add9fb175027cd0a114fd407d8eac116547646edae10753fae2e8fd", "zh": "顯示設定"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -3255263074665282753, "field": "m_text", "src_sha256": "7dc810108de0896d8905ab90321bb5707c6a2427e54198830b5113e0d57484e1", "zh": "略過訓練 [x]"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -2581176209765022913, "field": "m_text", "src_sha256": "cdffa6f041ba65233efa7b6889b6f974c3c2c6ea37165743221078f6793486cb", "zh": "啟動中"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -1816704297519135937, "field": "m_text", "src_sha256": "48ccd3a03dbbc2b96c67ff0da85552d845429993bcb164f0b9087c597b6ef3a9", "zh": "變更剩餘時間"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -706881549582056641, "field": "m_text", "src_sha256": "8f90d85ec13a0b1b12d81203f2f3262ca156028a94aeaf91ae52fcd5a9de4170", "zh": "是"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": -246291532617858241, "field": "m_text", "src_sha256": "8e4b07fb4aeb22c7ea8b2dc691a2bb0d9768c4438bd13f4775df6a968660494d", "zh": "輸入姓名"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 1697033810365137727, "field": "m_text", "src_sha256": "f6c244f98893cd951392f88864ef16a239999b2e95a6cebf5f6aa8d670460637", "zh": "關閉"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 2620200670835196735, "field": "m_text", "src_sha256": "c115f8c71e99c7fcec926f14f05c048b8ec566fe1cda2be89e8cb0877cf53b82", "zh": " (剩餘:"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 3015988805129552703, "field": "m_text", "src_sha256": "288fa91473cba572b5ab711a7bd8913e2e5979f5e6c5154d9982c08f0d2b487b", "zh": "環境設定"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 3676456124878963519, "field": "m_text", "src_sha256": "8f26d438109c877447c80b84eb7e4ba1e6768ebcfc5408f0bc3c0725956bf039", "zh": "結束"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 4123731890896978751, "field": "m_text", "src_sha256": "f196398fca03e4b754c63102f3fc099e50526bf38662b42f5e4e1f3ccae62a09", "zh": "+按鈕: 繼續遊戲\nATS按鈕: 從頭重來\n警醒裝置重置按鈕: 回到標題"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 4688159184543105855, "field": "m_text", "src_sha256": "5f3582c102e01aca9650e4a2b508de5ba3a964a6386edfa33763d74ef5b29e17", "zh": "剩餘"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 5828201431259693887, "field": "m_text", "src_sha256": "4363d5ca4a8bdc3b982d7e8f63b8d8aa661d31d25138732882bca8b90fa424f1", "zh": "debug顯示 [o]"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 6120378664126661439, "field": "m_text", "src_sha256": "007fe7745862bbbf6d8e4fa3329fac4224a714f0cc5fa84001994f34025fc3f4", "zh": "舊版維護"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 6281860256978649919, "field": "m_text", "src_sha256": "49577c89dd25cae49652330defe6fdbc979a1fdb3a17fd21957f6060731ebefb", "zh": "名額　剩餘時間："}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 6694944790802154303, "field": "m_text", "src_sha256": "856252cfcbd314e0b86e47283f2d72c102e401a8528e940697e9611cf72f28d2", "zh": "變更"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 6893988940465718079, "field": "m_text", "src_sha256": "0e14d148b46b8c0bcb53c2a69c9cc859763761443121eb2c2dd35bdb814d75b9", "zh": "速度"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 6981606510120813375, "field": "m_text", "src_sha256": "da68d72aba709529fa335160434f4baf6787cf5b4c296029bfd735e616b8466c", "zh": "補間最大速度倍率（即時套用）x"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 8189426489890259775, "field": "m_text", "src_sha256": "b62cf7e49c5077ea4c0dc96a5386fbba57808a73a8b5d78f0cba12175ed21bfc", "zh": "暫停中"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 8761002860384895807, "field": "m_text", "src_sha256": "48ef2b674823d03d45863e46e4706682f9588ef1d13921134ae3a8508483ffb5", "zh": "否"}
+{"file": "eea0fe59d3af548782443dec9cda7651.bundle", "path_id": 8830646183332496191, "field": "m_text", "src_sha256": "ee8b9863d094d7ebbf7c196c072618cea1702b35ca105efc70f939ab3664e247", "zh": "回到標題"}
+{"file": "level1", "path_id": 515, "field": "m_text", "src_sha256": "997b5ff84038b5bf6f21eaa9f4297ae80e2d3711e0da54d49ff4e65d4d0a11b7", "zh": "按按鈕繼續"}
+{"file": "level10", "path_id": 17, "field": "m_text", "src_sha256": "7b9b1cbfbcc6c2844674b84d91993bb170df1fd26768ce7fd9614dc1dfbba555", "zh": "<sprite name=NPad_buttonEast> 回到標題畫面"}
+{"file": "level11", "path_id": 57, "field": "m_text", "src_sha256": "cd99c1accc721ac86044a994ea7995ed894fe5c3576504431c68fb74f8055bbf", "zh": "載入中..."}
+{"file": "level2", "path_id": 1557, "field": "m_text", "src_sha256": "33ca6f9c7fbcf8d9e21862df6a0eff2a822e0922956d739d8b5d0c313d13ab03", "zh": "提示訊息"}
+{"file": "level2", "path_id": 1558, "field": "m_text", "src_sha256": "ed2cf9392945fe21df7ded291f21dbaebb3187bf735e581f1ab5d48959abe604", "zh": "換向把手"}
+{"file": "level2", "path_id": 1560, "field": "m_text", "src_sha256": "f66864f1d1ce09165b8298c8bd4cc7a3a85b8be1b5df8934051a4b4281aa2950", "zh": "淡雅"}
+{"file": "level2", "path_id": 1562, "field": "m_text", "src_sha256": "4ac5b64ed6a69ad75fdb0794f216eac6e87fe8b337a7cd1cbc3db3e4fbeebcbd", "zh": "已停在停車範圍內。\n按<sprite name=NPad_buttonNorth>到站。"}
+{"file": "level2", "path_id": 1564, "field": "m_text", "src_sha256": "09d646392f04a287d41e14a1609d470a06e51e7e8f8ef92cbde1ec02572f4b35", "zh": "由於使用遊戲用影像，停車位置略有差異。\n目前請將剩餘距離的顯示位置當作停車標。"}
+{"file": "level2", "path_id": 1566, "field": "m_text", "src_sha256": "ed98d80f074bdff37b1c43deec39a0229158928c5cc0e2088c1a30d3c523f57b", "zh": "由於使用遊戲用影像，目前畫面會有不一致的情形。\n前方列車已不顯示，請直接繼續前進。"}
+{"file": "level2", "path_id": 1567, "field": "m_text", "src_sha256": "2487730459bf43f22c8bdc62bffef97c7ef3e9d60057186f0e44461c26147f3f", "zh": "色調："}
+{"file": "level2", "path_id": 1568, "field": "m_text", "src_sha256": "dc8f9578d9831d0c4e6156e2c0bdebea47013afa6e9961d64fe17949630a5bfd", "zh": "已停在停車範圍內。\n按<sprite name=key_enter>到站。"}
+{"file": "level2", "path_id": 1569, "field": "m_text", "src_sha256": "68d9478abb0ec1b43c0840d856e12018250525b3c9acd03faf21a87c22617042", "zh": "示範行駛到此結束。\n駕駛辛苦了！\n\n<size=0.6e><color=#FFFFFF>請按Ｘ按鈕結束。</color></size>"}
+{"file": "level2", "path_id": 1571, "field": "m_text", "src_sha256": "cfd83e28b8aaa39ef738c44ac0afe62987e6f3aa2d6e889109d17e2a3a20f864", "zh": "成城學園前"}
+{"file": "level2", "path_id": 1572, "field": "m_text", "src_sha256": "0d8bd8545b0813e8394d06719d80c1e3cc614c0cc414230779112f7d58236f59", "zh": "由於使用遊戲用影像，目前畫面會有不一致的情形。\n雖然紅燈處可見前方列車，請直接繼續前進。"}
+{"file": "level2", "path_id": 1573, "field": "m_text", "src_sha256": "d66a7c0c5d3d360e56291c894e1174a73ca26a4f7d41586ff7d46b1f218b61b6", "zh": "由於使用遊戲用影像，目前畫面會有不一致的情形。\n號誌顯示為進行，請視為紅燈停車。"}
+{"file": "level2", "path_id": 1579, "field": "m_text", "src_sha256": "0ed7cf95f56afc5a6111e54b7cebf0218fff44cd8c146eb2a32390da9c09d18f", "zh": "等待列車長的開車通知"}
+{"file": "level3", "path_id": 196, "field": "m_text", "src_sha256": "5ae2798e7234b1aa199f94a7bb42903276eaf447928e2038e1f3b3f2e28d3af7", "zh": "要用哪一種<color=yellow>模式</color>遊玩？"}
+{"file": "level3", "path_id": 197, "field": "m_text", "src_sha256": "2a46761a4227c30ac23be14b14813aa11436384fe0bcb426899e82f23189853f", "zh": "本軟體支援<color=yellow>多螢幕</color>。"}
+{"file": "level3", "path_id": 198, "field": "m_text", "src_sha256": "3998789da5799b904e2247d790727a96c045c4caf6ba12b9195d6307dc5cda7c", "zh": "「一般駕駛」模式下，\n超過速限或異常低速行駛累計３次即中止駕駛，可享受遊戲式的駕駛樂趣。"}
+{"file": "level3", "path_id": 199, "field": "m_text", "src_sha256": "424242da84a46ad61db206389fac730224c9e85ee2e83c59d3f3ee03d07e6bb8", "zh": "<sprite name=key_esc>:略過"}
+{"file": "level3", "path_id": 200, "field": "m_text", "src_sha256": "f887a3f160d667265e6e19901e0554ce0ed7d9529feefb375958e99ca91e1659", "zh": "一般駕駛"}
+{"file": "level3", "path_id": 201, "field": "m_text", "src_sha256": "82ab50b25ec690f1839490639e2c72081f087050e7d146712a817f3451b115b9", "zh": "等待控制器連接中..."}
+{"file": "level3", "path_id": 202, "field": "m_text", "src_sha256": "40e69e9a3c0a875175236b6bf99d8a9a763798540769acc2baf40cb097898c6f", "zh": "自由駕駛"}
+{"file": "level3", "path_id": 204, "field": "m_text", "src_sha256": "83300aa7b16165a21194cb42b8e3fa9a29c560482e307426e1549531845e0be3", "zh": "<sprite name=NPad_buttonNorth>更新清單 <sprite name=NPad_dpad_y>選擇 <sprite name=NPad_buttonEast>確定"}
+{"file": "level3", "path_id": 205, "field": "m_text", "src_sha256": "ee3e26eb30bc98d255ac4ed5534ec90eb044efa0c349f22f5f40e389a5493533", "zh": "模擬駕駛"}
+{"file": "level3", "path_id": 206, "field": "m_text", "src_sha256": "9eccdca31ee358be4b8a4273b3fca9ed36012d62c8e754eccf25ca247c25bf62", "zh": "下一步"}
+{"file": "level3", "path_id": 207, "field": "m_text", "src_sha256": "064e0731a3d2e23a4aaad8caddc2fbaef424b4cf990cf47ac68f63b062a83a3c", "zh": "<color=yellow>儀表</color>要顯示在哪一個螢幕？\n<size=0.7e>請從下列偵測到的螢幕中選擇。"}
+{"file": "level3", "path_id": 208, "field": "m_text", "src_sha256": "2349b71f3833007316c81d3b81cb0a413105f4c5ebe5ddcc4a9f413e10b53a17", "zh": "<sprite name=key_r>更新清單   <sprite name=key_arrow_up><sprite name=key_arrow_down>選擇   <sprite name=key_enter>確定"}
+{"file": "level3", "path_id": 209, "field": "m_text", "src_sha256": "9e030e8f075c7383d2951cb7c254f09bd3125e585407a70fbe8b634f7e985220", "zh": "控制器連接OK！"}
+{"file": "level3", "path_id": 210, "field": "m_text", "src_sha256": "7c61fee4c8e399ee000062128d1219f37d9485ee416cc62eede6dcf75b60f7ac", "zh": "不顯示（顯示在主畫面）"}
+{"file": "level3", "path_id": 211, "field": "m_text", "src_sha256": "c53170a7378642cdca5ea4160b2e201c3c42e69dd63734793c759d778725df94", "zh": "※此設定可隨時從 標題→選項→<color=yellow>「儀表螢幕顯示位置」</color>變更。"}
+{"file": "level3", "path_id": 212, "field": "m_text", "src_sha256": "57d1182ebd1a272604981b41b07d069d9ba1b1737bafde69aac04d3c527bc0a9", "zh": "此設定可隨時從選項中變更。"}
+{"file": "level3", "path_id": 213, "field": "m_text", "src_sha256": "88b399124fe4eb2352d26d75e3677bf78d94d0b50dde1fa7ddc88326d369a031", "zh": "<color=#ff1111><size=1.5e>是否啟用了Steam輸入？</size></color>\n連接了不同的控制器。\n\n啟用Steam輸入會導致無法正確辨識控制器，\n請停用Steam輸入後<color=yellow>重新啟動遊戲</color>。\n\n\n"}
+{"file": "level3", "path_id": 214, "field": "m_text", "src_sha256": "757cdfcd6aaeee8bdab1fb74994cbd89d9b10eaaabe274f2e47acfbf2b4c04eb", "zh": "<sprite name=NPad_dpad_y>選擇 <sprite name=NPad_buttonEast>確定"}
+{"file": "level3", "path_id": 215, "field": "m_text", "src_sha256": "6ff3c0d522dc2b409c72183dd06da73704e701705ad9ddd80c8ded51323b1f3f", "zh": "請將<color=#308aff>【ZUIKI MasCon PRO】</color>連接到電腦。\n"}
+{"file": "level3", "path_id": 216, "field": "m_text", "src_sha256": "1e2d86335d4039f9ca82c6386335a487f48ecaad70933d84c2a685d6db4c094d", "zh": "<u>電腦連接兩台以上螢幕時</u>，可以將儀表分開顯示。\n\n若您持有<color=#308aff>【ZUIKI MasCon PRO 儀表螢幕】</color>，可享受更道地的駕駛體驗。\n\n此設定可隨時從 標題→選項→<color=yellow>「儀表顯示位置」</color>開啟。"}
+{"file": "level3", "path_id": 217, "field": "m_text", "src_sha256": "fc7bb4dcd4853b097214720b384b5e6bfb10b7afe10c135e108b889b00806543", "zh": "※持有「<color=yellow>警笛踏板</color>」者，\n請連接到<u>ZUIKI MasCon PRO主機</u>。"}
+{"file": "level3", "path_id": 218, "field": "m_text", "src_sha256": "1fd805f699c009873051ca867622b7337e1f0dd5d024f06b7578a3437280084c", "zh": "電腦連接兩台以上螢幕時，可以將儀表分開顯示。\n若您持有<color=#308aff>【ZUIKI MasCon PRO 儀表螢幕】</color>，可享受道地的駕駛體驗。"}
+{"file": "level3", "path_id": 219, "field": "m_text", "src_sha256": "1eecc5f7bd8153a7126cd30d1dbed5e5ef72165092d0f25b75ffaab3c895d3cd", "zh": "<sprite name=key_arrow_up><sprite name=key_arrow_down>選擇   <sprite name=key_enter>確定"}
+{"file": "level3", "path_id": 255, "field": "updateMsg", "src_sha256": "0aae4623f997893d5d290cf288680c3ed489699fc1ca6d7a7e7bc74a89f73f98", "zh": "本程式已更新為<color=yellow>「ＲＸ（新增研究開發功能）版」</color>。\n\n新增的部分是ＰＣ玩家熱切期盼的功能呈現：\n拿掉家用主機版鐵Pro系列所用的駕駛資訊畫面，\n改為參考前方景觀影像中的標誌行駛的<color=#FF8940>「模擬駕駛」模式</color>。\n\n請在選項畫面選擇<color=#FF8940>「模擬駕駛」</color>遊玩。\n<color=#9d9d9d>\n※ 本程式以「遊戲」為基礎，作為模擬器仍有不完備之處。\n※ 日後正式推出支援MasCon PRO的PC商品時，預計進一步改良。\n※ 模擬駕駛中的暫停畫面，試驗性加入了車輛行駛性能調整項目。\n※ 身為鐵道迷的一員，期盼能與大家一同讓鐵道遊戲更有樂趣。\n</color>\n2026.4 鐵道班　鐵Pro負責小組"}
+{"file": "level4", "path_id": 104, "field": "m_text", "src_sha256": "5b717728bbead38118553940600d0a6e78f6bab6a330874a69809e291682e3f5", "zh": "選項"}
+{"file": "level4", "path_id": 105, "field": "m_text", "src_sha256": "828f23dc9206bebddf0e8838702beb4beaa2d001930fe4efc74bbd5731ce528a", "zh": "結束遊戲"}
+{"file": "level4", "path_id": 109, "field": "m_text", "src_sha256": "021841178425d99eeb708ea99fb5e24fe95080d2666f48129dff29eebb2423ec", "zh": "開始駕駛"}
+{"file": "level4", "path_id": 110, "field": "m_text", "src_sha256": "32ab2a02a0d4b95b0a2ededc4dfdc60d2b0051008128f92fbc152e0e8facf0b8", "zh": "謝辭"}
+{"file": "level4", "path_id": 115, "field": "gratitudeText", "src_sha256": "4d2ae8780730fd8a07a08b76f0842f4ce62ac0093ef95dd5be0b5061c28b642e", "zh": "恭賀株式會社瑞起透過群眾募資\n 完成【 ZUIKI MasCon PRO 】！\n\n本軟體獲株式會社瑞起採用為群眾募資的延伸目標贈品，\n以敝公司內部已完成的PC研究開發用程式為基礎，\n改寫操作系統以配合ZUIKI MasCon PRO的特別版本。\n\n您可以用ZUIKI MasCon PRO體驗各種駕駛操作，\n謹以此作為祝賀與展示，敬贈給大家！\n\n株式會社Sonic Powered　鐵道班全體"}
+{"file": "level5", "path_id": 509, "field": "m_text", "src_sha256": "83684abee5e3d33ed958992f983f09da1cd81ad2db698138c44a675358210c9a", "zh": "<sprite name=key_tab>重設 <sprite name=key_arrow_up><sprite name=key_arrow_down>選擇 <sprite name=key_arrow_left><sprite name=key_arrow_right>變更設定 <sprite name=key_esc>返回"}
+{"file": "level5", "path_id": 510, "field": "m_text", "src_sha256": "e3d5096cee38417d15de8684e22712c0df9fc7b30137931f3a535efb66539293", "zh": "遊戲設定"}
+{"file": "level5", "path_id": 511, "field": "m_text", "src_sha256": "03a810b17809d7cf4dd2381bddbee76e48601c9adc040a9052baed86bde5ae5a", "zh": "按<sprite name=NPad_buttonNorth>可確認整體音量平衡。"}
+{"file": "level5", "path_id": 512, "field": "m_text", "src_sha256": "5af385dd2add9fb175027cd0a114fd407d8eac116547646edae10753fae2e8fd", "zh": "顯示設定"}
+{"file": "level5", "path_id": 513, "field": "m_text", "src_sha256": "a8eef379bad6facbfe8f08d6e6cdf2b06a75186d6ee2347dbbc3c2a3bf4271a6", "zh": "與實車相同，一段時間沒有駕駛操作且未理會警報（５秒）時，會啟動ＥＢ（緊急煞車）。\n請按警醒裝置重置按鈕，或操作段位、警笛等加以避免。"}
+{"file": "level5", "path_id": 514, "field": "m_text", "src_sha256": "7c866cca798b6983c62ad53aee3dbd41248e91d6fb4f296a3c3151c866bbe2df", "zh": "與實車相同，加速中要降低段位時，必須先回到「切」再推到目標段位，\n否則無法設為較低的加速段。僅從加速最大段退到加速2時會啟動定速運轉。\n"}
+{"file": "level5", "path_id": 515, "field": "m_text", "src_sha256": "f2b40122bec731fa5f56b1330fe2545e15bc6d6380c868517e46bd5191b4af41", "zh": "<sprite name=npad_select>重設 <sprite name=NPad_dpad_y>選擇 <sprite name=NPad_dpad_x>變更設定 <sprite name=NPad_buttonSouth>返回"}
+{"file": "level5", "path_id": 516, "field": "m_text", "src_sha256": "bc973e662912763dabc758fad94cd65f49d4b961a8e2ec7c56f6484959a0aad3", "zh": "聲音設定"}
+{"file": "level5", "path_id": 517, "field": "m_text", "src_sha256": "5448971e82c690a2c6b7ab9c8651b7792f5730e2b2f29991a485cce4eced7ae7", "zh": "若影像播放不順暢，請降低解析度以減輕處理負擔。"}
+{"file": "level5", "path_id": 518, "field": "m_text", "src_sha256": "5c3548d098f0003d05e2371a61e5b07c039d4ee1263eb730a68f8708c39c9d2a", "zh": "按<sprite name=key_t>可確認整體音量平衡。"}
+{"file": "level5", "path_id": 519, "field": "m_text", "src_sha256": "f56e9b4f9f874240f3306729af2586616541c184caffacfb9e5fe53a6aefd786", "zh": "顯示儀表螢幕時，會強制使用全螢幕模式。"}
+{"file": "level5", "path_id": 520, "field": "m_text", "src_sha256": "5c9a937d5af11e42155da2a7d89190ae6b91ca55fcbef24a8f28778f9a8363ff", "zh": "「一般駕駛」模式下，超過速限或異常低速行駛累計３次即中止駕駛，可享受遊戲式的駕駛樂趣。\n「自由駕駛」模式不會中止駕駛（遊戲結束），可依自己喜歡的方式駕駛。\n「模擬駕駛」模式減少駕駛資訊畫面等遊戲要素，可享受模擬器般的駕駛方式。"}
+{"file": "level5", "path_id": 523, "field": "m_text", "src_sha256": "c9351065213e7e123548be051049418b9418d6e5f0c4f6ea3a068bd154588cfe", "zh": "不顯示"}
+{"file": "level5", "path_id": 524, "field": "m_text", "src_sha256": "f887a3f160d667265e6e19901e0554ce0ed7d9529feefb375958e99ca91e1659", "zh": "一般駕駛"}
+{"file": "level5", "path_id": 527, "field": "m_text", "src_sha256": "f66864f1d1ce09165b8298c8bd4cc7a3a85b8be1b5df8934051a4b4281aa2950", "zh": "淡雅"}
+{"file": "level5", "path_id": 531, "field": "m_text", "src_sha256": "c9351065213e7e123548be051049418b9418d6e5f0c4f6ea3a068bd154588cfe", "zh": "不顯示"}
+{"file": "level5", "path_id": 532, "field": "m_text", "src_sha256": "33adb100c38694edbf851d866ed90a5adfa764f0f98f11ce89b6a6fbc0d33ec5", "zh": "左側"}
+{"file": "level5", "path_id": 533, "field": "m_text", "src_sha256": "7b7e479d9ec7d2b10955f55dfc100d3b7165452b873480ab9d889b648d26a165", "zh": "駕駛模式切換"}
+{"file": "level5", "path_id": 534, "field": "m_text", "src_sha256": "e47fc70e870bb768b572827ab2e93d5b32a233964c1204b82a305fb32270118d", "zh": "資訊畫面的速限"}
+{"file": "level5", "path_id": 535, "field": "m_text", "src_sha256": "77633e98365412eb63ad61f81c13e08a670316d3614e248c5439c9e044cb1883", "zh": "指認呼喚語音"}
+{"file": "level5", "path_id": 536, "field": "m_text", "src_sha256": "f559da8a4e2c39de88af05886418addedd6f9a9640e8bb88c6a68fc90785bfdf", "zh": "駕駛中的景色色調"}
+{"file": "level5", "path_id": 537, "field": "m_text", "src_sha256": "0a3b61b478d0e8dd68925ec82975c5c338968c5d8c704e7203108932f2da1b4d", "zh": "警醒裝置(EB)"}
+{"file": "level5", "path_id": 538, "field": "m_text", "src_sha256": "c30aa4cab4dafd5a99ddf28810870bfebafa5125f221c10f5e68bd42015cd9d1", "zh": "顯示車門動畫"}
+{"file": "level5", "path_id": 539, "field": "m_text", "src_sha256": "972aa788b643bf63eef03b500098f10703a9dddd68d2e2817d7e149582624e6f", "zh": "資訊畫面的理想速度"}
+{"file": "level5", "path_id": 540, "field": "m_text", "src_sha256": "25bd7ff99cba561858c1d20fb3cbc581fd20d7428cb993e907f4c44df7fa4a9e", "zh": "儀表螢幕顯示位置"}
+{"file": "level5", "path_id": 541, "field": "m_text", "src_sha256": "22eef143854d52f1dbd8b97d31fb7ec1a3c716edd56eca6fe1a60e092914818b", "zh": "駕駛中畫面資訊位置"}
+{"file": "level5", "path_id": 542, "field": "m_text", "src_sha256": "a470f3a174d04e60550622e7cb0b695b47691dfda533087e329c110d92d1c045", "zh": "停用直接退段"}
+{"file": "level5", "path_id": 543, "field": "m_text", "src_sha256": "a364a6adceeacfc51784430ccba5a82647e4d0864adb9c8a3670776eef7de59c", "zh": "解析度"}
+{"file": "level5", "path_id": 544, "field": "m_text", "src_sha256": "c72c1dfc2550b2bc628eeaebd74740025c780e720bb314472d4285e09b53ba0b", "zh": "全螢幕"}
+{"file": "level5", "path_id": 545, "field": "message", "src_sha256": "7d371c56e794fd1eb8ca110f9eed62e02601b8233eac2acf4403b0ebcab19940", "zh": "可調整指認呼喚的音量。"}
+{"file": "level5", "path_id": 546, "field": "message", "src_sha256": "ed0fb62c037cafc2cd26535e99d3baee7b78ddc3b08983daefcb27782a731cf7", "zh": "開啟後可享受更道地的駕駛樂趣！"}
+{"file": "level5", "path_id": 549, "field": "message", "src_sha256": "4b6ab68e0707d9256a7394f73a047faaa4c42ae4d1d905de277f6ce88de115a0", "zh": "關閉後可隱藏開車前的關門演出。"}
+{"file": "level5", "path_id": 550, "field": "message", "src_sha256": "7e4ab1f624172b53ed0e5c397719c1003bf9bb9804d0dc02b1f6d4d814ee5c13", "zh": "可用喜歡的色調欣賞駕駛中的景色！"}
+{"file": "level5", "path_id": 556, "field": "message", "src_sha256": "38aafada7e30dee287c96be2f6cca49803723c070863d2301c9ddf326a6a5ba3", "zh": "可變更聲音相關設定。"}
+{"file": "level5", "path_id": 557, "field": "message", "src_sha256": "d78669f752c8c9b8fcf0c7a2b7679e85bd7dbd47e08cb476e7cc1fb06e83fa1f", "zh": "切換駕駛中自動播放的指認呼喚語音 ON/OFF。"}
+{"file": "level5", "path_id": 558, "field": "message", "src_sha256": "6680604f0e45e86a9f0790c76df66bc938bca5b2ddcec4b35adbcd1933fc3fa0", "zh": "關閉後將看不到速限（紅線），\n可享受難度更高的駕駛！"}
+{"file": "level5", "path_id": 559, "field": "message", "src_sha256": "3b46a5e1b7245776ec509fa3ab689b7e9f562bf878d6174d8b7c9f6f5ea6bf8f", "zh": "調整駕駛中播放的車內廣播音量。"}
+{"file": "level5", "path_id": 560, "field": "message", "src_sha256": "b25ec8b67d064b16c1342227629fb29b7f251bd11a409ad02b3703d1af3c6cc4", "zh": "切換駕駛模式，享受不同的遊玩風格。"}
+{"file": "level5", "path_id": 561, "field": "message", "src_sha256": "ac330975b139efb1414dd7ec579f2d503a7ece1bf9a2f2d492fc71611f2900ed", "zh": "調整遊戲中播放的BGM音量。"}
+{"file": "level5", "path_id": 563, "field": "message", "src_sha256": "d8668479ec0296982fc965cc0c71dd5f7d8e49f142fe91a7f3c3fb3d65b9ec1e", "zh": "切換駕駛資訊畫面等遊戲資訊的顯示位置。"}
+{"file": "level5", "path_id": 568, "field": "message", "src_sha256": "30439192bb0d4931823647c25db27417c787f72a45a1bdffab27ed74f9ff2f34", "zh": "連接兩台以上螢幕時，可顯示儀表螢幕。\n若螢幕上已在顯示，需<color=yellow>重新啟動遊戲</color>才會套用設定。"}
+{"file": "level5", "path_id": 569, "field": "message", "src_sha256": "ff7b276008c3ac5a36290f5d895faf332c22de530e9cede46dc85e0f7a9ba1d2", "zh": "調整遊戲中各種效果音的音量。"}
+{"file": "level5", "path_id": 573, "field": "message", "src_sha256": "5b7cdf12d27956f0d6827488ba054088f67cf789f732a4d321b15562f697ab9c", "zh": "關閉後將看不到理想速度（綠線），\n可享受難度更高的駕駛！"}
+{"file": "level5", "path_id": 576, "field": "message", "src_sha256": "ed0fb62c037cafc2cd26535e99d3baee7b78ddc3b08983daefcb27782a731cf7", "zh": "開啟後可享受更道地的駕駛樂趣！"}
+{"file": "level5", "path_id": 585, "field": "message", "src_sha256": "0af87a3ff4bae5fba5702a83b7c2bffde05c324d29f44d8975388adcb845c075", "zh": "可變更顯示相關設定。"}
+{"file": "level5", "path_id": 591, "field": "message", "src_sha256": "4ae73279967414cc55e436a5b1d1b91e6e40bd454eeaf1bf8435395f3656fb67", "zh": "可選擇全螢幕模式或視窗模式。\n<color=yellow>顯示儀表螢幕時僅能使用全螢幕模式。</color>"}
+{"file": "level5", "path_id": 597, "field": "message", "src_sha256": "185e3e5135e4532d36037f304303e7b414fbc969c27e782a2e72ccc84e75fdb4", "zh": "可變更遊玩相關設定。"}
+{"file": "level5", "path_id": 598, "field": "message", "src_sha256": "fcc0cabe2f85ddf5e0c4ca1d9d68938597de71d9b6f402f2812f1e6e505f9657", "zh": "可變更解析度。影像顯示不順暢時，\n<color=green>降低解析度或許能改善。</color>"}
+{"file": "level5", "path_id": 602, "field": "message", "src_sha256": "a611627c5f6cb08e63a147ff8ef3333635d9b365daed9ec75f6f89c58173dac0", "zh": "調整駕駛中播放的行駛聲與環境音音量。"}
+{"file": "level5", "path_id": 613, "field": "options[0]", "src_sha256": "c9351065213e7e123548be051049418b9418d6e5f0c4f6ea3a068bd154588cfe", "zh": "不顯示"}
+{"file": "level5", "path_id": 615, "field": "options[0]", "src_sha256": "33adb100c38694edbf851d866ed90a5adfa764f0f98f11ce89b6a6fbc0d33ec5", "zh": "左側"}
+{"file": "level5", "path_id": 615, "field": "options[1]", "src_sha256": "3a9de46de01753fbe18d6642edf17c96eca5c00270fdfe9773c0842a1d23fc80", "zh": "右側"}
+{"file": "level5", "path_id": 618, "field": "options[0]", "src_sha256": "f887a3f160d667265e6e19901e0554ce0ed7d9529feefb375958e99ca91e1659", "zh": "一般駕駛"}
+{"file": "level5", "path_id": 618, "field": "options[1]", "src_sha256": "40e69e9a3c0a875175236b6bf99d8a9a763798540769acc2baf40cb097898c6f", "zh": "自由駕駛"}
+{"file": "level5", "path_id": 618, "field": "options[2]", "src_sha256": "ee3e26eb30bc98d255ac4ed5534ec90eb044efa0c349f22f5f40e389a5493533", "zh": "模擬駕駛"}
+{"file": "level5", "path_id": 621, "field": "options[0]", "src_sha256": "f66864f1d1ce09165b8298c8bd4cc7a3a85b8be1b5df8934051a4b4281aa2950", "zh": "淡雅"}
+{"file": "level5", "path_id": 621, "field": "options[1]", "src_sha256": "6f5de510e11de8b4c55ed1395cc4e133ec90600009ce5b8982586c194efef49d", "zh": "標準"}
+{"file": "level5", "path_id": 621, "field": "options[2]", "src_sha256": "f742b4e810a6f1c1824b659335e2ed92ee6d221ded60fb4dc413497f0030f57c", "zh": "清晰"}
+{"file": "level5", "path_id": 621, "field": "options[3]", "src_sha256": "b8aad3eec38e163639823ef0d4f87c4fee16edd6ce20738939668ef3c85f05a7", "zh": "鮮豔"}
+{"file": "level6", "path_id": 193, "field": "m_text", "src_sha256": "6225eebe698c20088815b0982d52c69f805f04c1cb7114ff872744a343f4bb2e", "zh": "<sprite name=npad_buttonnorth>駕駛模式："}
+{"file": "level6", "path_id": 195, "field": "m_text", "src_sha256": "760f0738d51e4b25d71e8a10b258e56793e4bfc9cf88652e2bab50ac66e1eb56", "zh": " <sprite name=key_arrow_up><sprite name=key_arrow_down>選擇 <sprite name=key_esc>返回"}
+{"file": "level6", "path_id": 196, "field": "m_text", "src_sha256": "c0ce5c1374550368b5e27df0016699b81d4a07c626989893731e253a2aa8d4ec", "zh": "-59分59秒"}
+{"file": "level6", "path_id": 199, "field": "m_text", "src_sha256": "20a022841f76a3f136ffcb9573442e9dda60cd5ea3232af7f16427206930d8b8", "zh": "導引訊息"}
+{"file": "level6", "path_id": 201, "field": "m_text", "src_sha256": "e9168475c1b50e8120f914569dac70347e6bb36fa4f43f167ce68fa2fac84757", "zh": "<sprite name=NPad_dpad_y>選擇  <sprite name=NPad_buttonSouth>返回"}
+{"file": "level6", "path_id": 202, "field": "m_text", "src_sha256": "f887a3f160d667265e6e19901e0554ce0ed7d9529feefb375958e99ca91e1659", "zh": "一般駕駛"}
+{"file": "level7", "path_id": 227, "field": "m_text", "src_sha256": "a60458a95e4b220d5e69b5d45fee84dfea1b4fed7777ec3525a503dd010bbcd2", "zh": "※行駛中從「P4」退到「P2」會啟動「定速運轉」。但若受坡度影響而增速，會自動解除。"}
+{"file": "level7", "path_id": 228, "field": "m_text", "src_sha256": "6f2bc3d803edce74ef2b987c89ef64474f0f5f9f2b23c2eea8edc53f96a87b41", "zh": "9分"}
+{"file": "level7", "path_id": 230, "field": "m_text", "src_sha256": "59af97dbaaafad02ce422cee7dd1988c681fb2b668d1945c512f9c39179b2099", "zh": "※換向把手扳不動時，\n請確認鑰匙是否已轉到\n<color=yellow>【入】</color>"}
+{"file": "level7", "path_id": 231, "field": "m_text", "src_sha256": "f9822f4ff4f10ec975089b6eb36e40cde0e49106a4e81d080b9df88c386785aa", "zh": "<sprite name=NPad_buttonEast>開始駕駛"}
+{"file": "level7", "path_id": 233, "field": "m_text", "src_sha256": "8eddfcf60be5f89299f2d920bab2784047e90b82466b28c04fb4fb1c6d9c2a28", "zh": "<sprite name=key_enter>開始駕駛"}
+{"file": "level7", "path_id": 234, "field": "m_text", "src_sha256": "5780a5684438c80022c8873c4e8015b037a074d764c6f5fb38f111a97bb25114", "zh": "<color=yellow>請將主控把手推到\n<color=red>【EB】</color>"}
+{"file": "level7", "path_id": 235, "field": "m_text", "src_sha256": "5ccd608028eb020e5d41bea1fa16a7ec6b24269c7455a328ed036e6ad73d85fc", "zh": "請將換向把手扳到\n<color=#11ddff>【前】</color>"}
+{"file": "level7", "path_id": 236, "field": "m_text", "src_sha256": "5f333b02d273dfb4c3c300892b98ac050462af1c8c4c72238906d51f5506b632", "zh": "此操作一覽可隨時按<sprite name=key_esc>從暫停畫面查看。"}
+{"file": "level7", "path_id": 237, "field": "m_text", "src_sha256": "ae324a99652a62a193654ecece1b6802b2ca41a89d877c9c17d556e8886b51bb", "zh": "<size=1.5e><align=center>駕駛操作</align></size>\n\n<sprite name=key_w>主控把手「上一段」\n<sprite name=key_s>主控把手「下一段」\n<sprite name=key_d>段位「最大」\n<sprite name=key_a>段位「切」\n<sprite name=key_e>警醒裝置重置\n<sprite name=key_arrow_up>換向把手（前進）\n<sprite name=key_arrow_down>換向把手（後退）\n<sprite name=key_f>坡道起步按鈕（減少倒溜）\n<sprite name=key_enter>停車站到站"}
+{"file": "level7", "path_id": 238, "field": "m_text", "src_sha256": "0b6d2abf6588fd652be7e797136a7bec53a9ffb6396c5ec77e2bbf2c32ea8011", "zh": "<size=1.5e><align=center>其他</align></size>\n\n<sprite name=key_space>電笛・氣笛\n<sprite name=key_lshift>電笛\n<sprite name=key_lctrl>氣笛\n<sprite name=key_m>音樂喇叭\n<sprite name=key_c>切換景觀影像色調\n<sprite name=key_lalt>切換距離單位\n\n\n<sprite name=key_esc>暫停"}
+{"file": "level8", "path_id": 92, "field": "m_text", "src_sha256": "c8038449bd55e72f3fbba7bc035b50c037d93bf5960067a9956ed753ea77bc73", "zh": "<sprite name=key_e>結束駕駛  <sprite name=key_esc>繼續"}
+{"file": "level8", "path_id": 94, "field": "m_text", "src_sha256": "be6a0d7a5966fad2895bf31e6f1907121ac2b68df88b33bb0ca85898460a4f7f", "zh": "<sprite name=NPad_buttonSouth>結束駕駛  <sprite name=NPad_start> 繼續"}
+{"file": "level8", "path_id": 95, "field": "m_text", "src_sha256": "46b3e11f4152c57b99e7acac62d019c714dc6d9a61f42ee8a1bf0a23cf09e660", "zh": "煞車 整體減速強度調整"}
+{"file": "level8", "path_id": 97, "field": "m_text", "src_sha256": "5a4ebbe42b584a2645481f658cf577f4aa3b3ab7c284df9dd6d0ff65624402fe", "zh": "加速 整體加速強度調整"}
+{"file": "level8", "path_id": 98, "field": "m_text", "src_sha256": "ae324a99652a62a193654ecece1b6802b2ca41a89d877c9c17d556e8886b51bb", "zh": "<size=1.5e><align=center>駕駛操作</align></size>\n\n<sprite name=key_w>主控把手「上一段」\n<sprite name=key_s>主控把手「下一段」\n<sprite name=key_d>段位「最大」\n<sprite name=key_a>段位「切」\n<sprite name=key_e>警醒裝置重置\n<sprite name=key_arrow_up>換向把手（前進）\n<sprite name=key_arrow_down>換向把手（後退）\n<sprite name=key_f>坡道起步按鈕（減少倒溜）\n<sprite name=key_enter>停車站到站"}
+{"file": "level8", "path_id": 100, "field": "m_text", "src_sha256": "0b6d2abf6588fd652be7e797136a7bec53a9ffb6396c5ec77e2bbf2c32ea8011", "zh": "<size=1.5e><align=center>其他</align></size>\n\n<sprite name=key_space>電笛・氣笛\n<sprite name=key_lshift>電笛\n<sprite name=key_lctrl>氣笛\n<sprite name=key_m>音樂喇叭\n<sprite name=key_c>切換景觀影像色調\n<sprite name=key_lalt>切換距離單位\n\n\n<sprite name=key_esc>暫停"}
+{"file": "level9", "path_id": 138, "field": "m_text", "src_sha256": "b69efa8606e130f60c19df0ab7c11eb4312a2d1ef5d161f5d5fb7e22f783dcb4", "zh": "0秒"}
+{"file": "level9", "path_id": 139, "field": "m_text", "src_sha256": "45af52fd00d5d420a02fbb0792be0fcc4064fa8038dbf99472ebb72d91f554ca", "zh": "<sprite name=NPad_buttonSouth>結束駕駛    <sprite name=NPad_buttonWest>再駕駛一次"}
+{"file": "level9", "path_id": 143, "field": "m_text", "src_sha256": "c99ca60fe2755087402a0d7b106e020ea0671ee4e88691e4c4c8b65ca3c0380e", "zh": "<sprite name=NPad_buttonSouth>結束駕駛    <sprite name=NPad_buttonWest>再駕駛一次   <sprite name=NPad_buttonEast> 下一步"}

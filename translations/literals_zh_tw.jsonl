@@ -1,0 +1,51 @@
+{"index": 1164, "src_sha256": "8d23dfe1cc31a6694860f2bfc853024738df7ecdd3bc0df8fad263c27fe1699e", "zh": "<Sprite=0> 開車鈴響起前，請將主控把手保持在煞車位置等候。"}
+{"index": 1165, "src_sha256": "87c899329dfe3b27019c1806144c639aa5b523d0822cde42360a85e9e0eaae59", "zh": "<Sprite=1> 開車時間到了。請將主控把手往身前拉，開車出發。"}
+{"index": 1205, "src_sha256": "f1e7a131729706f280fe10b95154913ea609ef782cedb90469f56395007f4bbc", "zh": "<color=#FF8940>模擬駕駛</color>"}
+{"index": 1206, "src_sha256": "b855ce86a688ba3e42a93a1342efd36b37ada358620356ba7f5c2b718ceb8f67", "zh": "<color=#FFFC40>自由駕駛</color>"}
+{"index": 1209, "src_sha256": "2aeca2a87d3e45227c261332d088db8fe8193672fdc127537553f85f9b52c181", "zh": "<color=red>超過速限，自動煞車減速中。請將主控把手移到「切」</color>"}
+{"index": 1210, "src_sha256": "bef5993deb44034efc238c12e5cc6c87f02e0356da63400c7ea2bfa6c3845179", "zh": "<color=red>行駛速度異常緩慢。請將主控把手往身前拉以加速</color>"}
+{"index": 1211, "src_sha256": "81bccc504eae3d75787eab57a90748f83160fb1bc74192ed226f133e94c8e026", "zh": "<color=yellow>警醒裝置警報響起。<color=green>請按重置按鈕</color></color>"}
+{"index": 1212, "src_sha256": "0320fa04bf3877b327fb65e06fd3a148f995752ec3ad9f20e5f418fd24b9186f", "zh": "<color=yellow>{0}: {1}（建議）</color>"}
+{"index": 1213, "src_sha256": "c8d9fefca44f4b37dae38822e4573928ffa72d49944f43b79720ebf1aad35b40", "zh": "<color=yellow>前方速限即將改變，請注意速度</color>"}
+{"index": 1236, "src_sha256": "75a2f67604ac00ff931fb3151d3702a820045332f8fc1ece9ec33d08648316f4", "zh": "<size=1.2e><color=red>【 ZUIKI MasCon PRO 已中斷連接 】</color>\n請確認控制器的連接線是否接妥。</size>"}
+{"index": 1237, "src_sha256": "99c0180529b5bc8de57f9898ea450da48d07efe34ed5cab710642a3ed617755b", "zh": "<size=1.2e><color=red>【 儀表螢幕已中斷連接 】</color>\n請確認儀表螢幕的各條連接線是否接妥。</size>"}
+{"index": 1238, "src_sha256": "a385f08e9a22c10dae703225e183d17be9b603e80f76eb13c9b7f12514a2ac3b", "zh": "<size=110><color=#FFFF00>換向把手在「切」位置</color>\n<size=64>請將換向把手扳到「前」再行駛"}
+{"index": 1239, "src_sha256": "fa98797d959c6f56165331e3aae7971fa3b65702414109fb8596f34fef0b9fa4", "zh": "<size=114><color=#FFFF00>無法再往前進</color>\n<size=64> 請將換向把手扳到「後」倒車"}
+{"index": 1240, "src_sha256": "5fc25162ec87c503fe2cb5285d453885e3ee5a3f9b358bd604eff138a6adbe67", "zh": "<size=114><color=#FFFF00>無法再往後退</color>\n<size=64> 請將換向把手扳到「前」行駛"}
+{"index": 1241, "src_sha256": "2635e070220a00cd7e4d57ae728f529bf708057b7af78aade2dd2aab9bbd33b8", "zh": "<size=22.5>已停在到站的停車範圍內。\n按<sprite name=NPad_buttonNorth>到站。"}
+{"index": 1242, "src_sha256": "dc9117e1b2d0ee285f2259dfd352bbe282920f36ad3129d58ebaf40e24688985", "zh": "<size=22.5>已停在到站的停車範圍內。\n按<sprite name=key_enter>到站。"}
+{"index": 1244, "src_sha256": "f9822f4ff4f10ec975089b6eb36e40cde0e49106a4e81d080b9df88c386785aa", "zh": "<sprite name=NPad_buttonEast>開始駕駛"}
+{"index": 10779, "src_sha256": "73274c5ac2ce67646c99c1fd83d02af0931ec6f4e8648e4dab9a52a0fa0a33a7", "zh": "「模擬駕駛」模式下，\n減少駕駛資訊畫面等遊戲要素，可享受模擬器般的駕駛方式。"}
+{"index": 10780, "src_sha256": "29e21b9e19bdaa9f4893d43de9996ae492cf8fa1b0e1742524763b534bdd007c", "zh": "「自由駕駛」模式下，\n不會中止駕駛（遊戲結束），可依自己喜歡的方式駕駛。"}
+{"index": 10781, "src_sha256": "3998789da5799b904e2247d790727a96c045c4caf6ba12b9195d6307dc5cda7c", "zh": "「一般駕駛」模式下，\n超過速限或異常低速行駛累計３次即中止駕駛，可享受遊戲式的駕駛樂趣。"}
+{"index": 10782, "src_sha256": "ab83b18d8fc18ff29da62b9d71c0d775cd21a46d369487166ee633e014f10fe4", "zh": "「一般駕駛」模式下，超過速限或異常低速行駛累計３次即中止駕駛，可享受遊戲式的駕駛樂趣。\n「自由駕駛」模式不會中止駕駛（遊戲結束），可依自己喜歡的方式駕駛。\n「模擬駕駛」模式減少駕駛資訊畫面等遊戲要素，可享受模擬器般的駕駛方式。"}
+{"index": 10786, "src_sha256": "b8aad3eec38e163639823ef0d4f87c4fee16edd6ce20738939668ef3c85f05a7", "zh": "鮮豔"}
+{"index": 10787, "src_sha256": "f742b4e810a6f1c1824b659335e2ed92ee6d221ded60fb4dc413497f0030f57c", "zh": "清晰"}
+{"index": 10788, "src_sha256": "916fb2992a0d791c70d76f5bde6f07c9493fabaf3dd3faed79b5e56281ffb69c", "zh": "要將所有設定重設嗎？"}
+{"index": 10789, "src_sha256": "959b42d78f4ee1254dac96ed2f10e6d9db3d613e118323812697d4dd2ec84040", "zh": "可切換駕駛模式！"}
+{"index": 10794, "src_sha256": "f66864f1d1ce09165b8298c8bd4cc7a3a85b8be1b5df8934051a4b4281aa2950", "zh": "淡雅"}
+{"index": 10795, "src_sha256": "e8958f4c0e2d82d90758729bf061f814fb41423aa4ead063a627c651e9ae6f90", "zh": "還不能開車。\n<Sprite=0> 開車鈴響起前，請將主控把手保持在煞車位置等候。"}
+{"index": 10803, "src_sha256": "62f9be58f598e5f491eaedb09aceebca38676a17ed5a565812b64a9e2a33181a", "zh": "略過後將改用「鍵盤操作」。\n要略過ZUIKI MasCon PRO的連接確認嗎？"}
+{"index": 10816, "src_sha256": "b2aaca213ba23cec7add0a45bac8ea292bb064556c87531dca5d90497d24c23d", "zh": "螢幕已中斷連接。"}
+{"index": 10820, "src_sha256": "fdb507a081c61298042b5b5533468b00013cef4d62c02ce2419823be0448ac77", "zh": "請將主控把手推到<color=red>EB</color>"}
+{"index": 10821, "src_sha256": "b5654bb0dc39f1b67a0c31c2411148b2a302389156d6e3384317b8c75756db1c", "zh": "主控把手往身前拉為加速<color=#00FFFF>【Ｐ】</color>，往前推為煞車<color=#ff5b4f>【Ｂ】</color>。\n將主控把手推到<color=red>【ＥＢ】</color>後，再把換向把手扳到【後】，<color=yellow>即可倒車。"}
+{"index": 10822, "src_sha256": "adac972359b7a84eb8d14d85411d78861b2a3c10afe7ddaf9f6d254d175447ae", "zh": "將主控把手往身前拉，讓列車前進吧！"}
+{"index": 10850, "src_sha256": "37ba4839c67e805f73b33ff9cb356164f8ee474f169092955a7d28616348f91e", "zh": "朝著停車時刻沿<color=green>【綠線】</color>前進，也可以在任意地點停車或後退！"}
+{"index": 10853, "src_sha256": "eaf6b94658edfbabaaa3ac9693320bab7341056aad2d53f92cd188029e4f3f9d", "zh": "出發進行！"}
+{"index": 10857, "src_sha256": "700b4b14cf1c82afe561839650a216f50f0547597270f1c2e7d3414f2838de7b", "zh": "以分秒不差的到站時刻為目標，開往下一站吧！"}
+{"index": 10858, "src_sha256": "428bc9716b2e7386cdfb2a81df537362d227fe4d5743efba5eba43e9e94235c4", "zh": "注意速限，調整行駛速度吧！"}
+{"index": 10869, "src_sha256": "2043c5c0801b34fefef73307b2a61c0503ffc1a9a9a854a132611921b023648e", "zh": "要儲存變更的設定嗎？"}
+{"index": 10877, "src_sha256": "e6de8c74dfdfac72d32a2c4df1e5bc4a54291ae2b1eaabcabd76c1b1e57a7c7c", "zh": "配合左側的<color=green>【綠線】</color>操作主控把手調整速度吧！"}
+{"index": 10897, "src_sha256": "0ab80aced5b4c864ac9c11bb3f560dbb68de941ee03fdbf82d6e15483e7002d4", "zh": "時間到"}
+{"index": 10901, "src_sha256": "65ffed1ad37ae74b5cc66d6a4b149e4d822ee5cc5898c96332d9805059980705", "zh": "確定要回到待機畫面嗎？"}
+{"index": 10902, "src_sha256": "d8ae42d250103d1ed59cba3e18aa88187619322559c91fad3a91d080c42a0dce", "zh": "確定要結束嗎？"}
+{"index": 10922, "src_sha256": "9c8b67ebac456ee09f92279144e40ff07e46c0d6859669b1279f0b0cbd020474", "zh": "已超過開車時刻。\n<Sprite=1> 請將主控把手往身前拉，開車出發。"}
+{"index": 10941, "src_sha256": "fb5c5d460e25a65833016917093ddcb63c18bd073ca09cca1cb4392362901a8f", "zh": "可以在任意地點停車或後退！"}
+{"index": 10945, "src_sha256": "c9351065213e7e123548be051049418b9418d6e5f0c4f6ea3a068bd154588cfe", "zh": "不顯示"}
+{"index": 10946, "src_sha256": "8e8da7f6ddc6e6854fcb603598a43875e38b30fba5dee53f674e054ef3270694", "zh": "儀表螢幕設定已更新。\n請重新啟動遊戲以套用。"}
+{"index": 10947, "src_sha256": "cc91213ab9b5c704db7e2e10351d5e48002b2d0f846ebd8a87b86dbfa9b46388", "zh": "儀表螢幕設定已更新。\n請重新啟動以套用。"}
+{"index": 10948, "src_sha256": "40b0a7e1830628019d27879874d095a5643b12d22e2facad3123eb19be1aacfd", "zh": "需<color=red>重新啟動遊戲</color>才會套用儀表螢幕設定。"}
+{"index": 10955, "src_sha256": "65c3dbad8ab998c7a7760a21a0b174fdff4b76b113fb48bd39d25242a686e61d", "zh": "請將換向把手扳到<color=green>前</color>"}
+{"index": 10956, "src_sha256": "f887a3f160d667265e6e19901e0554ce0ed7d9529feefb375958e99ca91e1659", "zh": "一般駕駛"}
+{"index": 10957, "src_sha256": "5097b9b5834c4ed775420b5e04bb1a4abaed0f23b85fd26095376f91ae2a11f7", "zh": "要中斷駕駛嗎？"}
+{"index": 10963, "src_sha256": "1e2768a2151b0d25b8c746773c4b2f54c54bba67b502675b99c18a1957bb6a58", "zh": "以停車位置分毫不差的完美駕駛為目標吧！"}

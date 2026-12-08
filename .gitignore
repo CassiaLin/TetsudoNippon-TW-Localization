@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+workspace/
+dist/
+_Backup_TW_Mod/
+*.bundle
+*.assets
+*.resS
+*.resource
+*.dat
