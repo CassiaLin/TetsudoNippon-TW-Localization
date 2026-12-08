@@ -2,6 +2,7 @@
 __pycache__/
 workspace/
 dist/
+runtime/
 _Backup_TW_Mod/
 *.bundle
 *.assets

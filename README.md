@@ -7,17 +7,22 @@
 
 ## 需求
 - Windows 11、Steam 版遊戲（build 23042520）。據報導本遊戲自 2026/12/11 起從 Steam 停止發行，屆時僅限已領取的帳號。
-- Python 3.10 以上（安裝 Python 時請勾選加入 PATH）
-- 字型已隨附（`assets/fonts/`，SIL OFL 1.1），不需另外安裝
+- **不需要自行安裝 Python**。首次執行需連網，下載約 40 MB。
 
 ## 使用
 1. 在本頁按「Code → Download ZIP」下載，解壓縮到路徑簡短的資料夾（例如 `D:\TrainMod`）。
-2. 在該資料夾開啟終端機，執行 `python -m pip install -r requirements.txt`。
-3. 關閉遊戲後執行 `Install_TW_Mod.bat`，依選單安裝或還原。
+2. 關閉遊戲，雙擊 `Install_TW_Mod.bat`。
+3. 首次執行會自動準備環境，完成後輸入 `1` 安裝。要移除中文化時輸入 `3`。
+
+> Windows 可能對下載的批次檔顯示安全性警告。確認來源是本倉庫後，按「其他資訊 → 仍要執行」。
+
+首次執行時，腳本 [setup/prepare_runtime.ps1](setup/prepare_runtime.ps1) 會從 python.org 與 PyPI 下載固定版本的
+可攜版 Python 和套件，核對 SHA-256 後放在本資料夾的 `runtime\`。不安裝到系統，刪除資料夾即清除。
 
 原始檔備份在遊戲目錄的 `_Backup_TW_Mod\`。偵測到檔案被外部修改（例如遊戲更新）時會中止。
 
-指令列：`python -I -X utf8 twmod.py build|install|restore|status [--game-dir 路徑]`
+開發者指令列（需自備 Python 3.10 以上並 `pip install -r requirements.txt`）：
+`python -I -X utf8 twmod.py build|install|restore|status [--game-dir 路徑]`
 
 > 若啟動遊戲出現錯誤 0x11C7，是 Windows「智慧型應用程式控制」擋下遊戲本身未簽章的執行檔，與本中文化無關。
 

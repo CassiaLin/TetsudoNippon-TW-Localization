@@ -2,8 +2,10 @@
 chcp 65001 >nul
 setlocal
 cd /d "%~dp0"
-set "PY=%~dp0.venv\Scripts\python.exe"
-if not exist "%PY%" set "PY=python"
+
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0setup\prepare_runtime.ps1"
+if errorlevel 1 goto nosetup
+set "PY=%~dp0runtime\python.exe"
 
 :menu
 echo.
@@ -16,19 +18,26 @@ echo 請先關閉遊戲再操作。
 set "CHOICE="
 set /p CHOICE=請輸入選項：
 if "%CHOICE%"=="1" goto install
-if "%CHOICE%"=="2" "%PY%" -I -X utf8 twmod.py status
-if "%CHOICE%"=="3" "%PY%" -I -X utf8 twmod.py restore
+if "%CHOICE%"=="2" "%PY%" -I -X utf8 twmod.py status %*
+if "%CHOICE%"=="3" "%PY%" -I -X utf8 twmod.py restore %*
 if "%CHOICE%"=="0" exit /b 0
 goto menu
 
 :install
-"%PY%" -I -X utf8 twmod.py build
+echo 建置中，約需一到數分鐘...
+"%PY%" -I -X utf8 twmod.py build %*
 if errorlevel 1 goto failed
-"%PY%" -I -X utf8 twmod.py install
+"%PY%" -I -X utf8 twmod.py install %*
 if errorlevel 1 goto failed
+echo 安裝完成。
 goto menu
 
 :failed
 echo 操作失敗，請保留上方訊息。
 pause
 goto menu
+
+:nosetup
+echo 無法準備執行環境，請確認網路連線後再試一次。
+pause
+exit /b 1
