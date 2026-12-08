@@ -25,13 +25,8 @@ TMP 字型：`rodin`（含 Fallback）、`kakugo`、`marugo`、`FOT-SkipPro-B`�
 ## 影片字幕
 抽查 3 支影片共 30 格（2 支主選單背景、1 支起動片段），沒有燒錄字幕。實際駕駛路段影片尚未逐支檢查。
 
-## 工具
-`tools/`：`inventory.py`、`summarize.py`、`export_textures.py`、`dump_strings.py`、`string_stats.py`、`metadata_strings.py`、`probe_video.py`、`video_frames.py`。
-環境：`.venv`（UnityPy 1.25.4、TypeTreeGeneratorAPI 0.0.10、imageio-ffmpeg）。
-`workspace/` 含遊戲原文與素材，只留本機，不可公開。
-
 ## 第一版建置（2026-12-08）
-- 流程：`tools/list_text.py` → 本機譯文 `workspace/zh_*.json` → `tools/export_pack.py`、`tools/make_texture_spec.py` → `tools/qa.py` → `twmod.py build/install`。
+- 流程見 [DEVELOPER_GUIDE.md](DEVELOPER_GUIDE.md)。分析用的一次性腳本已移除（可從 git 歷史取回）。
 - 已實機確認：改過的 level 檔可載入。未確認：bundle、貼圖、補字字型、程式字串。
 - Addressables 550 筆 CRC 皆為 0。
 - TMP 字型多為動態字型；缺字以 `tools/fontpatch.py` 附加到原 CFF 字型尾端。

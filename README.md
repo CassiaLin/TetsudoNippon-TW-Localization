@@ -21,10 +21,11 @@
 
 原始檔備份在遊戲目錄的 `_Backup_TW_Mod\`。偵測到檔案被外部修改（例如遊戲更新）時會中止。
 
-開發者指令列（需自備 Python 3.10 以上並 `pip install -r requirements.txt`）：
-`python -I -X utf8 twmod.py build|install|restore|status [--game-dir 路徑]`
-
 > 若啟動遊戲出現錯誤 0x11C7，是 Windows「智慧型應用程式控制」擋下遊戲本身未簽章的執行檔，與本中文化無關。
+
+## 自己翻譯（開發模式）
+想改用詞、補翻或做其他語言，用 `Dev_TW_Mod.bat`，流程為抽出原文 → 修改 → 匯入 → 檢查 → 安裝。
+詳見 [開發模式指南](docs/DEVELOPER_GUIDE.md)。
 
 ## 問題回報
 請到本倉庫的 Issues 回報漏翻、缺字、版面或安裝問題，附截圖與發生位置即可。請勿上傳遊戲檔案。

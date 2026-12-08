@@ -42,7 +42,11 @@
 {"file": "level2", "path_id": 1571, "field": "m_text", "src_sha256": "cfd83e28b8aaa39ef738c44ac0afe62987e6f3aa2d6e889109d17e2a3a20f864", "zh": "成城學園前"}
 {"file": "level2", "path_id": 1572, "field": "m_text", "src_sha256": "0d8bd8545b0813e8394d06719d80c1e3cc614c0cc414230779112f7d58236f59", "zh": "由於使用遊戲用影像，目前畫面會有不一致的情形。\n雖然紅燈處可見前方列車，請直接繼續前進。"}
 {"file": "level2", "path_id": 1573, "field": "m_text", "src_sha256": "d66a7c0c5d3d360e56291c894e1174a73ca26a4f7d41586ff7d46b1f218b61b6", "zh": "由於使用遊戲用影像，目前畫面會有不一致的情形。\n號誌顯示為進行，請視為紅燈停車。"}
+{"file": "level2", "path_id": 1575, "field": "m_text", "src_sha256": "f9ef695d7706e0798163caeebb6c846f0450cc17dc753f31ecadc8bad91ca714", "zh": "號誌"}
+{"file": "level2", "path_id": 1577, "field": "m_text", "src_sha256": "f9ef695d7706e0798163caeebb6c846f0450cc17dc753f31ecadc8bad91ca714", "zh": "號誌"}
+{"file": "level2", "path_id": 1578, "field": "m_text", "src_sha256": "f9ef695d7706e0798163caeebb6c846f0450cc17dc753f31ecadc8bad91ca714", "zh": "號誌"}
 {"file": "level2", "path_id": 1579, "field": "m_text", "src_sha256": "0ed7cf95f56afc5a6111e54b7cebf0218fff44cd8c146eb2a32390da9c09d18f", "zh": "等待列車長的開車通知"}
+{"file": "level2", "path_id": 1580, "field": "m_text", "src_sha256": "f9ef695d7706e0798163caeebb6c846f0450cc17dc753f31ecadc8bad91ca714", "zh": "號誌"}
 {"file": "level3", "path_id": 196, "field": "m_text", "src_sha256": "5ae2798e7234b1aa199f94a7bb42903276eaf447928e2038e1f3b3f2e28d3af7", "zh": "要用哪一種<color=yellow>模式</color>遊玩？"}
 {"file": "level3", "path_id": 197, "field": "m_text", "src_sha256": "2a46761a4227c30ac23be14b14813aa11436384fe0bcb426899e82f23189853f", "zh": "本軟體支援<color=yellow>多螢幕</color>。"}
 {"file": "level3", "path_id": 198, "field": "m_text", "src_sha256": "3998789da5799b904e2247d790727a96c045c4caf6ba12b9195d6307dc5cda7c", "zh": "「一般駕駛」模式下，\n超過速限或異常低速行駛累計３次即中止駕駛，可享受遊戲式的駕駛樂趣。"}
