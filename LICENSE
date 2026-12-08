@@ -22,6 +22,7 @@ SOFTWARE.
 
 ------------------------------------------------------------------------
 License scope: The MIT license above applies only to original project code,
-installer scripts and original technical documentation. Game-derived
+installer scripts and original technical documentation. Bundled Noto fonts are
+licensed under SIL OFL 1.1 (see assets/fonts). Game-derived
 translation data, game-related terminology and other third-party content are
 excluded. See docs/TRANSLATION_NOTICE.md.

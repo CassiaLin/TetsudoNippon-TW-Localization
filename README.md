@@ -8,7 +8,7 @@
 ## 需求
 - Windows 11、Steam 版遊戲（build 23042520）。據報導本遊戲自 2026/12/11 起從 Steam 停止發行，屆時僅限已領取的帳號。
 - Python 3.10 以上：`python -m pip install -r requirements.txt`
-- 系統內建字型 `C:\Windows\Fonts\NotoSansTC-VF.ttf`
+- 字型已隨附（`assets/fonts/`，SIL OFL 1.1），不需另外安裝
 
 ## 使用
 關閉遊戲後執行 `Install_TW_Mod.bat`，依選單安裝或還原。

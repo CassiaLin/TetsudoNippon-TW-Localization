@@ -10,24 +10,24 @@ op 欄位:
   stroke [寬, 顏色], glow [半徑, 顏色], shadow [dx, dy, 顏色], slant
   spans  [[文字, 顏色], ...] 同一行多色
 """
+import os
+
 from fontTools.ttLib import TTFont
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
-FONT = r"C:\Windows\Fonts\NotoSansTC-VF.ttf"
-
-
-FALLBACK = r"C:\Windows\Fonts\msjhbd.ttc"
+FONTS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", "fonts")
+FONT = os.path.join(FONTS, "NotoSansTC-VF.ttf")
+FALLBACK = os.path.join(FONTS, "NotoSansJP-VF.ttf")
 _cmap = None
 
 
 def font(size, weight, text=""):
-    """Noto Sans TC 缺字時（例如「狛」）整段改用微軟正黑體。"""
+    """Noto Sans TC 缺字時（例如「狛」）整段改用 Noto Sans JP。"""
     global _cmap
     if _cmap is None:
         _cmap = set(TTFont(FONT).getBestCmap())
-    if any(ord(c) not in _cmap for c in text if c.strip()):
-        return ImageFont.truetype(FALLBACK, size)
-    f = ImageFont.truetype(FONT, size)
+    missing = any(ord(c) not in _cmap for c in text if c.strip())
+    f = ImageFont.truetype(FALLBACK if missing else FONT, size)
     f.set_variation_by_axes([weight])
     return f
 

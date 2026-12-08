@@ -31,7 +31,7 @@ PACK = os.path.join(HERE, "translations")
 DIST = os.path.join(HERE, "dist", "full")
 BACKUP = "_Backup_TW_Mod"
 APP_ID = 4535450
-DONOR_FONT = r"C:\Windows\Fonts\NotoSansTC-VF.ttf"
+DONOR_FONT = os.path.join(HERE, "assets", "fonts", "NotoSansTC-VF.ttf")
 FONT_FILES = ("resources.assets", "sharedassets0.assets")
 BUNDLE_DIR = "StreamingAssets/aa/StandaloneWindows64"
 
