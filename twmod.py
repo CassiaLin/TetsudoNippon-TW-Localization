@@ -73,6 +73,16 @@ def find_game():
     sys.exit("找不到遊戲，請用 --game-dir 指定")
 
 
+def short(rel):
+    """遊戲資料夾名稱很長；備份與建置目錄改用 Data，避免超過 Windows 260 字元限制。"""
+    head, _, tail = rel.partition("/")
+    return f"Data/{tail}" if tail and head.endswith("_Data") else rel
+
+
+def dist_path(rel):
+    return os.path.join(DIST, short(rel))
+
+
 def read_jsonl(name):
     with open(os.path.join(PACK, name), encoding="utf-8") as f:
         return [json.loads(line) for line in f]
@@ -90,9 +100,13 @@ class Game:
                 return json.load(f)
         return {"files": {}}
 
+    def backup_path(self, rel):
+        legacy = os.path.join(self.root, BACKUP, rel)  # 舊版以完整資料夾名稱備份
+        return legacy if os.path.exists(legacy) else os.path.join(self.root, BACKUP, short(rel))
+
     def source(self, rel):
         """取原版檔：有備份用備份；備份以外的情況確認未被本工具改過。"""
-        backup = os.path.join(self.root, BACKUP, rel)
+        backup = self.backup_path(rel)
         if os.path.exists(backup):
             record = self.manifest()["files"][rel]
             current = sha_file(os.path.join(self.root, rel))
@@ -174,7 +188,7 @@ def apply_textures(sf, entries):
 
 
 def write(game, rel, data):
-    dst = os.path.join(DIST, rel)
+    dst = dist_path(rel)
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     with open(dst, "wb") as f:
         f.write(data)
@@ -286,7 +300,7 @@ def build(game):
     built.append(build_metadata(game, literals))
     built = [b for b in built if b]
     with open(os.path.join(DIST, "build.json"), "w", encoding="utf-8") as f:
-        json.dump({rel: sha_file(os.path.join(DIST, rel)) for rel in built}, f, ensure_ascii=False, indent=1)
+        json.dump({rel: sha_file(dist_path(rel)) for rel in built}, f, ensure_ascii=False, indent=1)
     print(f"完成：{len(built)} 個檔案，程式字串 {len(literals)} 筆")
 
 
@@ -296,13 +310,13 @@ def install(game):
     man = game.manifest()
     # 全部檢查通過才開始寫入
     for rel, digest in built.items():
-        assert sha_file(os.path.join(DIST, rel)) == digest, f"建置檔損毀: {rel}"
+        assert sha_file(dist_path(rel)) == digest, f"建置檔損毀: {rel}"
         game.source(rel)
     stale = [rel for rel in man["files"] if rel not in built]
     if stale:
         sys.exit(f"先前安裝的檔案不在本次建置中，請先 restore：{stale}")
     for rel, digest in built.items():
-        target, backup = os.path.join(game.root, rel), os.path.join(game.root, BACKUP, rel)
+        target, backup = os.path.join(game.root, rel), game.backup_path(rel)
         if rel not in man["files"]:
             os.makedirs(os.path.dirname(backup), exist_ok=True)
             shutil.copy2(target, backup)
@@ -314,8 +328,9 @@ def install(game):
         os.makedirs(os.path.dirname(game.manifest_path), exist_ok=True)
         with open(game.manifest_path, "w", encoding="utf-8") as f:
             json.dump(man, f, ensure_ascii=False, indent=1)
-        shutil.copyfile(os.path.join(DIST, rel), target + ".twtmp")
-        os.replace(target + ".twtmp", target)
+        temp = os.path.join(game.root, BACKUP, "install.tmp")
+        shutil.copyfile(dist_path(rel), temp)
+        os.replace(temp, target)
     status(game)
 
 
